@@ -75,6 +75,7 @@ With the default parameters, the two versions have the following specifications:
 4. Render the model (**F6**) and export an STL (**F7**).
    Ready-made STLs for the default dimensions are in the repository root.
 5. Print v2 at **100%**. Print v1 at **98%** (thread fit, see below).
+6. Using a garden hose nozzle that can be closed? Read [Shut-off Nozzles and Shower Hose Strength](#-shut-off-nozzles-and-shower-hose-strength) first.
 
 ### Key parameters
 
@@ -124,6 +125,19 @@ FDM plastics shrink slightly as they cool. The scripts compensate for this:
 * **If the thread binds:** lower `thread_scale` a little (e.g. `0.96`). If it is loose, raise it. Only the thread diameter changes.
 
 > **Assembly tip:** before pushing the hose onto the barb, dip its end in boiling water for about 30 seconds. The heat softens the rubber/PVC, so it slides over the scaled-up teeth easily. As it cools, it shrinks tightly around the printed part. Secure it with a metal worm-drive clamp on the clamp zone for a permanent, leak-proof connection.
+
+## 💧 Shut-off Nozzles and Shower Hose Strength
+
+In normal use, the end of a shower hose is always open: water flows out through the shower head, so the hose sees only part of the mains pressure. A garden hose nozzle that can be closed (a spray gun with a trigger or an off position) changes this. When the nozzle is closed, the water stops and the full static mains pressure builds up along the whole line: the shower hose, the adapter and the garden hose. Shutting the nozzle quickly also adds a short pressure spike (water hammer).
+
+Many shower hoses, especially cheap ones, aren't made to hold full mains pressure for long. They can bulge, start leaking at the crimped ends, or burst. **If you use a shut-off nozzle, check how strong your shower hose is:**
+* **Check the rating:** find out what pressure the shower hose is rated for and compare it with the water pressure in your home (typically around 3–6 bar). If the hose has no rating, assume it isn't made for this.
+* **Check its condition:** don't use a hose with kinks, cracks, bulges or corrosion at the ends.
+* **Close the tap, not just the nozzle:** when you finish or take a break, turn off the shower mixer so the line doesn't stay under pressure. Don't leave it pressurised unattended.
+* **Close the nozzle slowly** to limit water hammer.
+* **If in doubt,** use an open-ended hose or a nozzle without a shut-off, and control the flow with the shower mixer instead.
+
+The printed adapter and the clamp connection carry the same pressure in this setup, so print the adapter with the recommended settings and check all connections for leaks before you use it.
 
 ## 📝 Changelog
 
