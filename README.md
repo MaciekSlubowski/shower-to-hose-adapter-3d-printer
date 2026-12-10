@@ -139,6 +139,8 @@ Many shower hoses, especially cheap ones, aren't made to hold full mains pressur
 
 ## 📝 Changelog
 
+**Docs update** – Added a warning about shower hose strength when using a shut-off garden hose nozzle. No changes to the model files.
+
 **v2.1** – Thread fit fixed for printing at 100%
 * `thread_scale` 0.99 → 0.97 (crest ~20.17 mm, the same as the 98%-scaled v1 print that fitted)
 * Explicit `thread_depth = 0.98` → printed root ~18.37 mm (v2's shallower root was larger than the nut's minor diameter)
