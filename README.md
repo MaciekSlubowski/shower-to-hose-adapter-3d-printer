@@ -137,8 +137,6 @@ Many shower hoses, especially cheap ones, aren't made to hold full mains pressur
 * **Close the nozzle slowly** to limit water hammer.
 * **If in doubt,** use an open-ended hose or a nozzle without a shut-off, and control the flow with the shower mixer instead.
 
-The printed adapter and the clamp connection carry the same pressure in this setup, so print the adapter with the recommended settings and check all connections for leaks before you use it.
-
 ## 📝 Changelog
 
 **v2.1** – Thread fit fixed for printing at 100%
